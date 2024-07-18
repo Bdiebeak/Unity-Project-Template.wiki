@@ -2,9 +2,9 @@ It is important to keep each part (and module) of a project separate and not mix
 To achieve this, it is helpful to create a clear structure or hierarchy.  
 
 A good hierarchy could look like:
->- **Backend** - 
+>- **Backend**
 >	- ...
->- **Frontend** - 
+>- **Frontend**
 >	- **Assets**
 >		- **Art**
 >			- **Materials**
@@ -17,8 +17,9 @@ A good hierarchy could look like:
 >			- **Runtime** - code for runtime logic
 >				- **Meta** - meta part of app (e.g. UI menu)
 >				- **Core** - 
->			- **Infrastructure** - 
->                       - **Utilities** - 
+>			- **Infrastructure** - the main components for configuration, launching and operation of the app.
+>                       - **Utilities** - additional code for services, extensions and etc.
+>               - **Prefabs**
 >		- **Settings** - project settings (e.g. lighting settings, import presets, etc.)
 >		- **...**
->- **Shared** - shared code for front and back developers (models, requests, etc.)
+>- **Shared** - shared code for frontend and backend (models, requests, etc.)
