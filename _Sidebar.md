@@ -1,3 +1,3 @@
 1. [Disclaimer](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Disclaimer)
 2. [Description](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Description)
-3. 
+2.1. [Description](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Description)
