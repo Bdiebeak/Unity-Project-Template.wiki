@@ -13,11 +13,11 @@ A good hierarchy could look like:
 >			- **Sprites**
 >			- **Textures**
 >		- **Code**
->			- **Editor** - code for editor stuff like custom windows and etc.
+>			- **Editor** - code for editor features (custom windows, etc.)
 >			- **Runtime** - code for runtime logic
 >				- **Meta** - meta part of app (e.g. UI menu)
 >				- **Core** - 
->			- **Infrastructure** - the main components for configuration, launching and operation of the app.
+>			- **Infrastructure** - the main components for configuring, launching and operating the app.
 >                       - **Utilities** - additional code for services, extensions and etc.
 >               - **Prefabs**
 >		- **Settings** - project settings (e.g. lighting settings, import presets, etc.)
