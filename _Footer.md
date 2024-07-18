@@ -1,1 +1,1 @@
-[Next Page](https://openchat.team/ru)
+[Next Page]()
