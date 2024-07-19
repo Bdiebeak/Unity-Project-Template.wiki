@@ -16,12 +16,12 @@ It might look like:
 >			- **Runtime** - code for runtime logic
 >				- **Meta** - meta part of app (e.g. UI menu)
 >				- **Core** - core, repeatable logic
->			- **Infrastructure** - the main components for configuring, launching and operating the app.  
->                       - **Utilities** - additional code for services, extensions and etc.
->               - **Prefabs**
+>			- **Infrastructure** - the main components for configuring, launching and operating the app
+>			- **Utilities** - additional code for services, extensions and etc.
+>		- **Prefabs**
 >		- **Settings** - project settings (e.g. lighting settings, import presets, etc.)
 >		- **...**
->- **Shared** - shared code for frontend and backend (models, requests, etc.)
+> - **Shared** - shared code for frontend and backend (models, requests, etc.)
 
 With this approach, the `Backend`, `Frontend` and `Shared` modules can all be separate repositories.  
 The `Shared`, for example, can be linked to the project as a submodule.  
