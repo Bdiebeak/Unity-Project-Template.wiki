@@ -3,3 +3,6 @@
 2.1. [Folders Hierarchy](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Folders-Hierarchy)  
 2.2. [Entry Point](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Entry-Point)  
 2.3. [DI](https://github.com/Bdiebeak/Unity-Project-Template/wiki/DI)  
+3. [How to use](https://github.com/Bdiebeak/Unity-Project-Template/wiki/How-to-use)
+4. [Good practices]()
+5. [Plugins]()
