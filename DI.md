@@ -13,4 +13,4 @@ You should remember a few simple rules:
 - The constructor should only include logic for initializing dependencies, not for performing any other tasks;
 - Dependencies should be based on abstractions, not on specific implementations (follow `DIP`);
 
-This template uses Zenject as the DI (dependency injection) library, which is currently the industry standard.
+This template uses `Zenject` as the dependency injectio framework, which is currently the industry standard.
