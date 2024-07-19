@@ -1,5 +1,4 @@
-It is important to keep each part (and module) of a project separate and not mix them together.  
-To achieve this, it is helpful to create a clear structure or hierarchy.  
+It is important to keep each part (and module) of a project separate and not mix them together. To achieve this, you should create a clear structure and project hierarchy.  
 
 A good hierarchy could look like:
 >- **Backend**
