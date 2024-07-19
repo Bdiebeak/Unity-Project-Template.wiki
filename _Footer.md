@@ -1,1 +1,1 @@
-[Home](https://github.com/Bdiebeak/Unity-Project-Template/wiki)
+[Go to home page](https://github.com/Bdiebeak/Unity-Project-Template/wiki)
