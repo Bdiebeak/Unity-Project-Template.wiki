@@ -15,8 +15,8 @@ It might look like:
 >			- **Editor** - code for editor features (custom windows, etc.)
 >			- **Runtime** - code for runtime logic
 >				- **Meta** - meta part of app (e.g. UI menu)
->				- **Core** - 
->			- **Infrastructure** - the main components for configuring, launching and operating the app.
+>				- **Core** - core, repeatable logic
+>			- **Infrastructure** - the main components for configuring, launching and operating the app.  
 >                       - **Utilities** - additional code for services, extensions and etc.
 >               - **Prefabs**
 >		- **Settings** - project settings (e.g. lighting settings, import presets, etc.)
