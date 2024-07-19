@@ -23,3 +23,10 @@ A good hierarchy could look like:
 >		- **Settings** - project settings (e.g. lighting settings, import presets, etc.)
 >		- **...**
 >- **Shared** - shared code for frontend and backend (models, requests, etc.)
+
+With this approach, the `Backend`, `Frontend` and `Shared` modules can all be separate repositories.  
+The `Shared`, for example, can be linked to the project as a submodule.  
+
+A good practice to put project files into a special folder inside `Assets`. You can name it `Project` or with real project's name.  
+Over time, projects get messy with third-party plugins and SDKs. The `Assets` folder can quickly become full, making it harder to manage.  
+With separate folder, you can avoid this issue.  
