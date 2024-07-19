@@ -11,5 +11,4 @@
 [InGameDebugConsole](https://github.com/yasirkula/UnityIngameDebugConsole) - debug console for displaying game logs and entering certain commands.  
 
 **NativePlugins** - native plugins for mobile devices with ready-made implementations of functionality.  
-[NativeShare](https://github.com/yasirkula/UnityNativeShare).  
-[NativeGallery](https://github.com/yasirkula/UnityNativeGallery).  
+[NativeShare](https://github.com/yasirkula/UnityNativeShare), [NativeGallery](https://github.com/yasirkula/UnityNativeGallery).  
