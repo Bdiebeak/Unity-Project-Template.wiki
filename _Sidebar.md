@@ -1,3 +1,3 @@
 1. [Disclaimer](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Disclaimer)  
 2. [Description](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Description)  
-2.1. [Folders Hierarchy](https://github.com/Bdiebeak/Unity-Project-Template/wiki/FoldersHierarchy)  
+2.1. [Folders Hierarchy](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Folders-Hierarchy)  
