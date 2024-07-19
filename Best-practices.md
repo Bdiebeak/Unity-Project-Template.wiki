@@ -54,15 +54,14 @@ There are two main types:
 - **Separate**: disables specific features. For example, if `LOGS` is present in the parameters, logs will be enabled, but if it's not present, logs will be disabled.
 - **Combined**: disables a set of features. For example, if `PRODUCTION` is specified, all debug features will be disabled.
 
-## Composition over inheritance
-Избегайте больших цепочек наследования. Лучше воспользоваться композицией.
-Композиция позволяет меньше зависеть от иерархии классов и легче менять структуру программы. Например, если вы используете наследование, то изменение базового класса может повлиять на все классы, наследующиеся от него. Кроме того, код становится удобнее читать - не нужно прыгать по большой цепочки наследования классов, чтобы понять что и как работает.
+## Composition Over Inheritance
+Avoid large inheritance chains and use composition instead.  
+Composition makes it easier to change the program's structure. For example, when using inheritance, changing the base class can affect all classes that inherit from it - this is inconvenient.  
+Additionally, the code is easier to read when using composition, as there is no need to navigate through a large inheritance chain to understand how things work.
 
 ## Assemblies
-Assembly Definitions лучше называть с припиской названия проекта (`ProjectName.Editor` и т.п.). Такой нейминг поможет избежать коллизии между сборками при импорте сторонних плагинов.
-
-## Testing
-Тестирование - это, конечно, хорошо, но в реальности ему не всегда уделяют должное время. Если вы нашли время для написания тестов - это прекрасно. Старайтесь покрыть тестами как можно большую часть кода.
+Assembly Definitions better to name with project prefix (e.g. `ProjectName.Editor`). This will help to avoid conflicts between builds when importing third-party plugins.
 
 ## Constants
-Не хардкодьте значения, особенно текст для UI. Лучше всего выносить константные значения: различные параметры и тем более строковые сообщения в отдельные места. Во-первых, это может помочь избежать дублирования кода, а во-вторых, облегчит жизни при добавлении в проект, например, локализации или удаленных конфигов.
+Don't hardcode values.
+It is better to use constants for various parameters and string messages. This approach can help avoid code duplication and make it easier to add localization or remote configurations to the project in the future.
