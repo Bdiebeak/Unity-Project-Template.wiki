@@ -13,33 +13,46 @@ It's common to have several branches when maintaining a repository:
 - **Features**: a collection of branches in which developers create a new branch for each new task. If the project uses a task tracking system, the branch name may include the task number, for example: `features/11-player-movement`.
 
 ## Logs
-Важно покрывать логами как можно большую часть программного кода. Это поможет выявить странное и некорректное поведение, оптимизировать приложение и, конечно же, вовремя заметить баг. Может быть полезно разделение логов на фичи, чтобы легче было отфильтровать их и выключить по необходимости.
-Например: `[02-02-24 17:19:29] [WEAPONS]: Damage 15.`
+It is important to log as much of the program's code as possible.  
+This will help to detect strange and incorrect behavior, optimize the application, and, of course, catch bugs in time.  
+You may want to split the logs into different categories so that they are easier to filter and turn off if necessary.  
+For example: `[02-02-24 17:19:29] [WEAPONS]: Damage 15`.
 
 ## Teamwork
-Стоит избегать конфликтов. Я имею ввиду конфликты, связанные с работой контроля версий, но и на личные не стоит тратить время и нервы. Для уменьшения количества конфликтов во время работы нужно пытаться максимально декомпозировать префабы при параллельной работе и по возможности инициализировать все из кода, т.к. конфликты в коде гораздо проще решаемы.
+It is worth avoiding conflicts. I mean, conflicts related to the work of version control. But it's not worth wasting time on personal ones either.  
+To reduce the number of conflicts during work, try to decompose your prefabs as much as possible when working in parallel, and initialize everything from code, if possible. This is because conflicts in code are much easier to resolve.
  
-## Profiling and testing
-Профайлинг и тестирование приложения должны производиться на протяжении всего цикла разработки, начиная с самого раннего этапа. Нужно это для того, чтобы не запустить проект и не тратить бесконечное количество времени на его оптимизацию и оживление в дальнейшем. Желательно профайлить и тестировать каждую более менее большую фичу и делать это на разных платформах, с разным железом.
+## Profiling & Testing
+Profiling and testing should be done throughout the entire development cycle, starting from the early stages.  
+This is important to avoid ruining a project and spending amounts of time optimizing and reworking it in the future.  
+It's recommended to profile and test each major feature, as well as smaller ones, on different platforms and hardware configurations.
 
-## Task tracking
-При разработке проекта стоит составлять список задач - будущих, активных, тестируемых и завершенных. А перед началом какой-то конкретной задачи стоит разбивать ее на этапы, если сама задача недостаточно декомпозирована. Это помогает понять, оценить все этапы работы и выявить проблемные места. При этом разработчик не будет тратить большое количество времени на обдумывание следующего шага, а просто перейдет к нему из заранее подготовленного списка задач.
+## Task Tracking
+When developing a project, it's helpful to create a list of tasks - future, current, tested, and completed.  
+First, think about what you need to do. Then, if the task is too big, break it into smaller parts.  
+This will help you understand, evaluate each stage of the work, and identify potential problems. At the same time, it will prevent you from spending a lot of time trying to decide what step to do next, as you can simply move on to the next task from a pre-planned list.
 
-## Over engineering
-Довольно часто разработчики начинают создавать большое количество ненужных на текущий момент вещей. Нужно двигаться от задачи и покрывать лишь ее требования, не усложняя и не увеличивая время на разработку того, что по итогу может не пригодиться. Если в задаче поставлена реализация чего-то конкретного, не нужно включать в нее что-либо еще.
+## Overengineering
+Quite often, developers start creating a large number of currently unnecessary things.  
+You need to do only task requirements, without complicating or increasing the time to develop something that may not be useful now.  
+If the task has an implementation of something specific, you do not need to include anything else in it.
 
 
 # Work with code
 ## Codestyle
-Советую договориться о конкретном стиле написания кода в команде. Это поможет улучшить читаемость проекта каждому разработчику.
+Of course you should have a specific code conventions about how to write code as a team. This would help to improve the readability of the project for each developer.
 
-## Not your code
-Нужно уметь уважать чужой код. Не стоит изменять на свой лад каждый файл с кодом, который писали не вы. Тем более, если этот код работает. Вы рискуете сломать что-то и потратить много времени на переписывание уже готовой задачи. Единственное исключение - правки костылей.
+## Not Your Code
+You need to be respectful of other devs code.  
+It's not necessary to change every file with code that wasn't written by you in your own way. Especially if that code works and has been reviewed.  
+You could risk breaking something or spending a lot of time rewriting a task that has already been completed.  
+The only exception to this is if you notice a major problem, in which case you should report it to your lead.
 
 ## Directives 
-Defines помогают включать и отключать некоторый функционал проекта, который должен запускаться в том или ином окружении. Можно выделить два основных вида:
-  - **Раздельные** - отключает конкретный функционал. Например, наличие `LOGS` в параметрах включает логи, а его отсутствие - отключает;
-  - **Комбинированные** - отключает совокупность функционала. Например, наличие `PRODUCTION` отключает весь дебажный функционал;
+Preprocessor directives help you enable and disable certain features of a project that needs to run in a specific environment.  
+There are two main types: 
+- **Separate**: disables specific features. For example, if `LOGS` is present in the parameters, logs will be enabled, but if it's not present, logs will be disabled.
+- **Combined**: disables a set of features. For example, if `PRODUCTION` is specified, all debug features will be disabled.
 
 ## Composition over inheritance
 Избегайте больших цепочек наследования. Лучше воспользоваться композицией.
