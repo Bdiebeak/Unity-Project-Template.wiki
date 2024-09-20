@@ -1,3 +1,8 @@
+**UnityPlugins**  
+[Search Extensions](https://github.com/Unity-Technologies/com.unity.search.extensions) - Unity extensions for quick search in project files. Includes something like [DependenciesHunter](https://github.com/AlexeyPerov/Unity-Dependencies-Hunter).  
+[Localization](https://docs.unity3d.com/Packages/com.unity.localization@1.5) - Unity localization package.  
+
+**Third Party Assets** - most of them are industry standards.
 [Zenject](https://github.com/modesttree/Zenject) - DI container. It is a kind of industry standard that is used in a huge number of projects to work with dependencies.  
 [VContainer](https://github.com/hadashiA/VContainer)- DI container, which, according to the authors, works much faster than Zenject and doesn't contain extra third-party things like Signals (from Zenject).  
 [UniRX](https://github.com/neuecc/UniRx) - plugin for creating reactive fields. It is most often used to notify the UI about changes in data models.  
@@ -12,7 +17,3 @@
 
 **NativePlugins** - native plugins for mobile devices with ready-made implementations of functionality.  
 [NativeShare](https://github.com/yasirkula/UnityNativeShare), [NativeGallery](https://github.com/yasirkula/UnityNativeGallery).  
-
-**UnityPlugins**  
-[Search Extensions](https://github.com/Unity-Technologies/com.unity.search.extensions) - Unity extensions for quick search in project files. Includes something like [DependenciesHunter](https://github.com/AlexeyPerov/Unity-Dependencies-Hunter).  
-[Localization](https://docs.unity3d.com/Packages/com.unity.localization@1.5) - Unity localization package.  
