@@ -9,3 +9,4 @@ Welcome to the Unity Project Template wiki!
 3. [How to use](https://github.com/Bdiebeak/Unity-Project-Template/wiki/How-to-use)
 4. [Good practices](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Best-practices)
 5. [Plugins](https://github.com/Bdiebeak/Unity-Project-Template/wiki/Plugins)
+6. [TODO](https://github.com/Bdiebeak/Unity-Project-Template/wiki/TODO)
